@@ -1,25 +1,13 @@
 
 import React, { useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-
-import {
-  ArrowRight,
-  ChevronLeft,
-  ChevronRight,
-  MapPin,
-  Clock3,
-  Star,
-  ImageOff,
-} from "lucide-react";
-
+import { ArrowRight, ChevronLeft, ChevronRight, MapPin, Clock3, Star, ImageOff, } from "lucide-react";
 import "./RelatedPackages.css";
 
 const normalize = (value) =>
   String(value || "").trim().toLowerCase();
 
-/* ========================================
-   PACKAGE CARD
-======================================== */
+/* ======================================== PACKAGE CARD ======================================== */
 
 const PackageCard = ({ slug, item }) => {
   const [imageError, setImageError] = useState(false);
@@ -140,9 +128,7 @@ const PackageCard = ({ slug, item }) => {
   );
 };
 
-/* ========================================
-   RELATED PACKAGES
-======================================== */
+/* ======================================== RELATED PACKAGES ======================================== */
 
 const RelatedPackages = ({
   currentSlug,
@@ -194,8 +180,7 @@ const RelatedPackages = ({
 
     if (!slider) return;
 
-    const maxScroll =
-      slider.scrollWidth - slider.clientWidth;
+    const maxScroll = slider.scrollWidth - slider.clientWidth;
 
     setCanGoBack(slider.scrollLeft > 5);
 
@@ -232,11 +217,9 @@ const RelatedPackages = ({
 
     if (!card) return;
 
-    const gap =
-      parseFloat(getComputedStyle(slider).columnGap) || 0;
+    const gap = parseFloat(getComputedStyle(slider).columnGap) || 0;
 
-    const distance =
-      card.getBoundingClientRect().width + gap;
+    const distance = card.getBoundingClientRect().width + gap;
 
     slider.scrollBy({
       left: direction * distance,
@@ -251,10 +234,7 @@ const RelatedPackages = ({
   if (!relatedPackages.length) return null;
 
   return (
-    <section
-      className="rp-section"
-      aria-labelledby="rp-section-heading"
-    >
+    <section className="rp-section" aria-labelledby="rp-section-heading">
       <div className="rp-container">
 
         {/* Section Header */}
