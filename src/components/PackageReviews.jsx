@@ -1,15 +1,6 @@
 
 import React, { useMemo, useState } from "react";
-import {
-  Star,
-  Quote,
-  CheckCircle2,
-  ArrowRight,
-  ChevronDown,
-  MessageSquare,
-  MapPin,
-} from "lucide-react";
-
+import { Star, Quote, CheckCircle2, ArrowRight, ChevronDown, MessageSquare, MapPin, } from "lucide-react";
 import "./PackageReviews.css";
 
 const PAGE_SIZE = 3;
