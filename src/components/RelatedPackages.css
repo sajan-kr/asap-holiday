@@ -32,9 +32,7 @@
   padding: 0 24px;
 }
 
-/* =========================================
-   SECTION HEADER
-========================================= */
+/* ========================================= SECTION HEADER ========================================= */
 
 .rp-header {
   display: flex;
@@ -94,9 +92,7 @@
   text-align: left;
 }
 
-/* =========================================
-   NAVIGATION BUTTONS
-========================================= */
+/* ========================================= NAVIGATION BUTTONS ========================================= */
 
 .rp-navigation {
   display: flex;
@@ -116,10 +112,7 @@
   background: #ffffff;
   color: var(--rp-navy);
   cursor: pointer;
-  transition:
-    background 0.25s ease,
-    color 0.25s ease,
-    border-color 0.25s ease;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
 .rp-nav-btn:not(:disabled):hover,
@@ -139,9 +132,7 @@
   cursor: not-allowed;
 }
 
-/* =========================================
-   PACKAGE SLIDER
-========================================= */
+/* ========================================= PACKAGE SLIDER ========================================= */
 
 .rp-slider {
   display: grid;
@@ -160,9 +151,7 @@
   display: none;
 }
 
-/* =========================================
-   PACKAGE CARD
-========================================= */
+/* ========================================= PACKAGE CARD ========================================= */
 
 .rp-card {
   display: flex;
@@ -175,9 +164,7 @@
   box-shadow: 0 5px 18px rgba(16, 43, 83, 0.04);
   scroll-snap-align: start;
   text-align: left;
-  transition:
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .rp-card:hover {
@@ -185,9 +172,7 @@
   box-shadow: 0 8px 24px rgba(16, 43, 83, 0.09);
 }
 
-/* =========================================
-   PACKAGE IMAGE
-========================================= */
+/* ========================================= PACKAGE IMAGE ========================================= */
 
 .rp-card-image {
   position: relative;
@@ -264,9 +249,7 @@
   color: #f5a623;
 }
 
-/* =========================================
-   CARD CONTENT
-========================================= */
+/* ========================================= CARD CONTENT ========================================= */
 
 .rp-card-content {
   display: flex;
@@ -355,9 +338,7 @@
   text-align: left;
 }
 
-/* =========================================
-   PRICE AND CTA
-========================================= */
+/* ========================================= PRICE AND CTA ========================================= */
 
 .rp-card-footer {
   display: flex;
@@ -426,10 +407,7 @@
   font-weight: 700;
   line-height: 1.5;
   text-decoration: none;
-  transition:
-    background 0.25s ease,
-    border-color 0.25s ease,
-    box-shadow 0.25s ease;
+  transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .rp-explore-btn:hover {
@@ -448,9 +426,7 @@
   transform: translateX(3px);
 }
 
-/* =========================================
-   ACCESSIBILITY
-========================================= */
+/* ========================================= ACCESSIBILITY ========================================= */
 
 .rp-section a:focus-visible,
 .rp-section button:focus-visible,
@@ -459,9 +435,7 @@
   outline-offset: 3px;
 }
 
-/* =========================================
-   TABLET
-========================================= */
+/* ========================================= TABLET ========================================= */
 
 @media (max-width: 1024px) {
   .rp-slider {
@@ -482,9 +456,7 @@
   }
 }
 
-/* =========================================
-   MOBILE
-========================================= */
+/* ========================================= MOBILE ========================================= */
 
 @media (max-width: 600px) {
   .rp-section {
@@ -566,9 +538,7 @@
   }
 }
 
-/* =========================================
-   REDUCED MOTION
-========================================= */
+/* ========================================= REDUCED MOTION ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
